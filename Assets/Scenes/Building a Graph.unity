@@ -205,6 +205,7 @@ GameObject:
   m_Component:
   - component: {fileID: 255856150}
   - component: {fileID: 255856149}
+  - component: {fileID: 255856151}
   m_Layer: 0
   m_Name: Graph
   m_TagString: Untagged
@@ -219,7 +220,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 255856148}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: aeeaef12c806b094f823d3bb95be3340, type: 3}
   m_Name: 
@@ -227,6 +228,9 @@ MonoBehaviour:
   pointPrefab: {fileID: 1051572678227814530, guid: fab8d040d32084147bf3a1fb1e0719b9, type: 3}
   resolution: 50
   function: 0
+  transitionMode: 0
+  functionDuration: 1
+  transitionDuration: 1
 --- !u!4 &255856150
 Transform:
   m_ObjectHideFlags: 0
@@ -242,6 +246,26 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &255856151
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 255856148}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 363d1d7a8e4a2ef4795646c3d407c26a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  computeShader: {fileID: 7200000, guid: 2f0e5b1945163fd41baadedd48a0d8e0, type: 3}
+  resolution: 200
+  function: 0
+  transitionMode: 0
+  functionDuration: 1
+  transitionDuration: 1
+  material: {fileID: -876546973899608171, guid: 9d8d86749a4184049b71a34757e4dffc, type: 3}
+  mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &330585543
 GameObject:
   m_ObjectHideFlags: 0
@@ -777,6 +801,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   display: {fileID: 453083917}
+  displayMode: 0
+  sampleDuration: 1
 --- !u!1 &1845604834
 GameObject:
   m_ObjectHideFlags: 0

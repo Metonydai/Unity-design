@@ -10,10 +10,11 @@ public static class FunctionLibrary
     public enum FunctionName { Wave, MultiWave, Ripple, Sphere, Torus, Cylinder };
     static Function[] functions = { Wave, MultiWave, Ripple, Sphere, Torus, Cylinder };
 
-    public static Function GetFunction(FunctionName name)
-    {
-        return functions[(int)name];
-    }
+    public static Function GetFunction(FunctionName name) => functions[(int)name];
+    //public static Function GetFunction(FunctionName name)
+    //{
+    //    return functions[(int)name];
+    //}
 
     public static FunctionName GetNextFunctionName(FunctionName name)
     {
@@ -25,6 +26,8 @@ public static class FunctionLibrary
         var choice = (FunctionName)Random.Range(1, functions.Length);
         return (choice == name) ? 0 : choice;
     }
+
+    public static int FunctionCount => functions.Length;
 
     public static Vector3 Wave(float u, float v, float t)
     {
